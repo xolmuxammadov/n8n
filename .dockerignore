@@ -47,6 +47,7 @@ dist/task-runner-javascript/**/*.tsbuildinfo
 !package.json
 !pnpm-lock.yaml
 !pnpm-workspace.yaml
+!turbo.json
 !patches
 !patches/**
 !scripts
